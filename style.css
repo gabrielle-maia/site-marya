@@ -1,0 +1,278 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #fff4f5;
+    color: #583e45;
+    font: 17px/1.85 Georgia,serif;
+}
+
+header,section,footer {
+    padding: 64px 24px;
+}
+
+header {
+    min-height: 90vh;
+    display: grid;
+    place-items: center;
+    background: radial-gradient(ellipse at top right,#fff0b9,transparent 65%),#fbe0e8;
+    text-align: center;
+}
+
+h1,h2,p {
+    margin: 0 0 22px;
+}
+
+h1 {
+    font-size: clamp(48px,9vw,100px);
+    line-height: 1.05;
+    font-weight: 400;
+    letter-spacing: -3px;
+}
+
+h2 {
+    font-size: clamp(30px,5vw,48px);
+    line-height: 1.2;
+    font-weight: 400;
+}
+
+small,.eyebrow,button,a.btn {
+    font: 600 12px/1.5 system-ui,sans-serif;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.eyebrow {
+    color: #945669;
+    margin-bottom: 20px;
+}
+
+.hero {
+    max-width: 760px;
+}
+
+.hero img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid #fff9ed;
+    box-shadow: 0 10px 35px #a45b7025;
+    margin-bottom: 20px;
+}
+
+.btn,button {
+    display: inline-block;
+    background: #754653;
+    color: white;
+    border: 0;
+    border-radius: 40px;
+    padding: 15px 25px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform .2s,background .2s;
+}
+
+button:hover,.btn:hover {
+    transform: translateY(-3px);
+    background: #9b5b70;
+}
+
+button:focus-visible,a:focus-visible {
+    outline: 3px solid #ac7650;
+    outline-offset: 4px;
+}
+
+.wrap {
+    max-width: 900px;
+    margin: auto;
+}
+
+.letter {
+    max-width: 680px;
+    margin: auto;
+}
+
+.split {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 48px;
+    align-items: center;
+}
+
+.photo {
+    margin: 0;
+    background: #fffdf6;
+    padding: 12px 12px 28px;
+    border-radius: 5px;
+    box-shadow: 0 12px 35px #81515c20;
+    transform: rotate(-3deg);
+}
+
+.photo img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    display: block;
+    border-radius: 3px;
+    cursor: zoom-in;
+}
+
+.photo figcaption {
+    text-align: center;
+    font-style: italic;
+    margin-top: 12px;
+    font-size: 15px;
+}
+
+.yellow {
+    background: #fff4cf;
+}
+
+.quote {
+    text-align: center;
+    font-size: clamp(30px,5vw,55px);
+    line-height: 1.3;
+    font-style: italic;
+    color: #895367;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+    margin-top: 32px;
+}
+
+.gallery .photo:nth-child(2) {
+    transform: rotate(3deg);
+}
+
+.gallery img {
+    height: 330px;
+}
+
+.center {
+    text-align: center;
+}
+
+.end {
+    background: #f9dce5;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#surprise {
+    margin: 30px auto 0;
+    max-width: 550px;
+    padding: 24px;
+    background: #fff4cf;
+    border-radius: 20px;
+    font-size: 24px;
+}
+
+dialog {
+    border: 0;
+    background: transparent;
+    padding: 0;
+    max-width: 90vw;
+    max-height: 90vh;
+}
+
+dialog::backdrop {
+    background: #30202ddd;
+}
+
+dialog img {
+    max-width: 90vw;
+    max-height: 78vh;
+    display: block;
+    margin: auto;
+}
+
+dialog button {
+    display: block;
+    margin: 10px auto;
+}
+
+.heart {
+    position: fixed;
+    pointer-events: none;
+    z-index: 10;
+    animation: float 2.5s ease-out forwards;
+    color: #b45d79;
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-75vh) rotate(30deg);
+        opacity: 0;
+    }
+
+}
+
+footer {
+    text-align: center;
+    font-size: 14px;
+    padding: 24px;
+}
+
+.rule {
+    width: 60px;
+    height: 1px;
+    background: #c68d9d;
+    margin: 30px auto;
+}
+
+@media(max-width:650px) {
+    header,section {
+        padding: 48px 22px;
+    }
+
+    .split {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .photo {
+        max-width: 320px;
+        margin: auto;
+    }
+
+    .gallery {
+        gap: 14px;
+    }
+
+    .gallery .photo {
+        padding: 7px 7px 15px;
+    }
+
+    .gallery img {
+        height: 220px;
+    }
+
+    .gallery figcaption {
+        font-size: 12px;
+    }
+
+}
+
+@media(prefers-reduced-motion:reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
